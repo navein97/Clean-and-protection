@@ -166,8 +166,8 @@ function App() {
       <section className="py-12 bg-brand-red/5 border-y border-brand-red/10">
         <div className="container mx-auto px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-            <div className="flex items-center gap-4">
-              <div className="p-3 bg-brand-red rounded-full">
+            <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
+              <div className="p-3 bg-brand-red rounded-full flex-shrink-0">
                 <CheckCircle className="text-white" size={24} />
               </div>
               <div>
@@ -176,8 +176,8 @@ function App() {
               </div>
             </div>
             <div className="h-px w-full md:w-px md:h-12 bg-white/10" />
-            <div className="flex items-center gap-4">
-              <div className="p-3 bg-brand-red rounded-full">
+            <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
+              <div className="p-3 bg-brand-red rounded-full flex-shrink-0">
                 <Clock className="text-white" size={24} />
               </div>
               <div>
@@ -186,8 +186,8 @@ function App() {
               </div>
             </div>
             <div className="h-px w-full md:w-px md:h-12 bg-white/10" />
-            <div className="flex items-center gap-4">
-              <div className="p-3 bg-brand-red rounded-full">
+            <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
+              <div className="p-3 bg-brand-red rounded-full flex-shrink-0">
                 <MapPin className="text-white" size={24} />
               </div>
               <div>
